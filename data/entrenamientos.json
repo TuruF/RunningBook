@@ -1,5 +1,14 @@
 [
     {
+    "fecha":"2026-12-01",
+    "tipo":"Tirada",
+    "distancia":14,
+    "tiempo":"01:16:00",
+    "ritmo":"5:26",
+    "temperatura":"0ºC",
+    "sensaciones":"Se nota el peso de la piernas y que he cogido un poco de agujetas, sobretodo en el gemelo derecho, de ahí que el ritmo sea más alto que los últimos días, pero en líneas generales todo bien sin sufrir."
+    },
+    {
     "fecha":"2026-11-29",
     "tipo":"Tirada",
     "distancia":14.62,
