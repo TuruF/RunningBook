@@ -1,5 +1,14 @@
 [
     {
+    "fecha":"2026-12-09",
+    "tipo":"Tirada",
+    "distancia":13.62,
+    "tiempo":"01:17:00",
+    "ritmo":"5:39",
+    "temperatura":"1ºC",
+    "sensaciones":"Hoy ha sido el peor entreno con diferencia, ritmo lento y las piernas pesaban toneladas."
+    },
+    {
     "fecha":"2026-12-03",
     "tipo":"Tirada",
     "distancia":17,
