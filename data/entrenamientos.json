@@ -1,5 +1,14 @@
 [
     {
+    "fecha":"2026-12-11",
+    "tipo":"Tirada",
+    "distancia":14,
+    "tiempo":"01:16:00",
+    "ritmo":"5:26",
+    "temperatura":"-2ºC",
+    "sensaciones":"Estoy intentando recuperar el ritmo pero me cuesta horrores, el cuerpo sigue pesando toneladas y aparecen dolores inesperados como el de hoy en la rodilla izquierda."
+    },
+    {
     "fecha":"2026-12-09",
     "tipo":"Tirada",
     "distancia":13.62,
