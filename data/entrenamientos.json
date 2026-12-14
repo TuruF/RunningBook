@@ -1,5 +1,14 @@
 [
     {
+    "fecha":"2026-12-14",
+    "tipo":"Tirada",
+    "distancia":14.3,
+    "tiempo":"01:17:30",
+    "ritmo":"5:25",
+    "temperatura":"-1ºC",
+    "sensaciones":"Sigo con molestias en la rodilla izquierda, pero afianzando el ritmo sin sufrir demasiado."
+    },
+    {
     "fecha":"2026-12-11",
     "tipo":"Tirada",
     "distancia":14,
