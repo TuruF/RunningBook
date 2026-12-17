@@ -1,5 +1,14 @@
 [
     {
+    "fecha":"2026-12-17",
+    "tipo":"Tirada",
+    "distancia":16.8,
+    "tiempo":"01:34:00",
+    "ritmo":"5:36",
+    "temperatura":"7ºC",
+    "sensaciones":"Sigo con molestias en la rodilla izquierda, hoy el recorrido ha sido por la calle debido a que ayer estuvo lloviendo y sumado al dolor de rodilla el ritmo es mucho más lento."
+    },
+    {
     "fecha":"2026-12-14",
     "tipo":"Tirada",
     "distancia":14.3,
